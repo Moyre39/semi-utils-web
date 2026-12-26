@@ -1,12 +1,12 @@
 # 第三方声明
 
-浏览器交付使用 Vue 运行时、exifr 和 fflate，均在安装包内核对 MIT 正文。版权声明和许可全文随静态包 licenses.html 分发。构建、编译和测试工具仅用于开发。
+浏览器交付使用 Vue 运行时、exifr、fflate 和 Vite 生成的浏览器加载辅助代码，均在安装包内核对 MIT 正文。版权声明和许可全文随静态包 licenses.html 分发。构建、编译和测试工具仅用于开发。
 
-原项目 Apache-2.0 正文见 LICENSE，本地快照无独立 NOTICE。Web 实现参考模板布局和原处理器的行为。原版 Python、ExifTool 及示例照片均未复制至 dist。仅在旧版对照环境运行 ExifTool，其许可独立于主项目。
+[leslievan / Semi-Utils](https://github.com/leslievan/semi-utils) 的 Apache-2.0 正文见 [LICENSE](LICENSE)，本地快照无独立 NOTICE。Moyre39 将原项目的模板布局与照片处理逻辑移植到 TypeScript 和 Canvas，重写了界面、EXIF 解析及批量导出。原版 Python、ExifTool 及示例照片均未复制至 dist。仅在旧版对照环境运行 ExifTool，其许可独立于主项目。
 
 ## 原版资源
 
-双栏水印使用阿里巴巴普惠体 2.0。项目方于 2026-11-15 确认下列两份原始字体可随本站公开分发。
+双栏水印可选用阿里巴巴普惠体 2.0。Copyright © 2020-2021 Alibaba (China) Co., Ltd. All rights reserved. 字体与下方品牌图片的授权范围独立于 Web 代码的 Apache-2.0 许可。项目方于 2026-11-15 确认下列两份原始字体可随本站公开分发。
 
 - AlibabaPuHuiTi-2-45-Light.otf
 - AlibabaPuHuiTi-2-85-Bold.otf
@@ -18,9 +18,9 @@ Shot on 模板随包提供原始 Roboto-Regular.ttf 和 Roboto-Medium.ttf。两�
 - Roboto-Bold.ttf
 - Roboto-Light.ttf
 
-## 用户提供的品牌图片
+## 品牌图片
 
-项目方于 2026-11-14 确认可随本站公开分发。来源为单独提供的 logos 目录；以下图案等比例缩小至最长边 1024 像素并以 PNG 存储，仅用于相机品牌标识。商标归各自权利人所有。empty.png 是空白占位，由关闭 Logo 开关实现。
+项目方于 2026-11-14 确认可随本站公开分发。来源为单独提供的 logos 目录；以下图案等比例缩小至最长边 1024 像素并以 PNG 存储，仅用于相机品牌标识。商标归各自权利人所有。项目方的站点分发确认不构成对下游的独立素材授权。empty.png 是空白占位，由关闭 Logo 开关实现。
 
 - apple.png
 - canon.png
