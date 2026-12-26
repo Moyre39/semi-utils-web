@@ -1,10 +1,14 @@
 # Semi-Utils · 照片水印
 
+> 本项目的 Web 版由 AI 辅助开发，AI 参与了代码编写、测试和文档撰写。
+
 在浏览器里给照片加上镜头、机身、焦距、光圈、快门和 ISO。拖入照片，选择模板，预览后单张导出或批量下载 ZIP。照片和 EXIF 都在本机处理，部署只需要静态文件托管。
 
 这是 [leslievan / Semi-Utils](https://github.com/leslievan/semi-utils) 的社区 Web 移植版，由 [Moyre39](https://github.com/Moyre39) 维护。原项目的照片布局和参数处理在浏览器中用 Vue、TypeScript 和 Canvas 重新实现。
 
 ## 五分钟部署
+
+已有静态服务器时，可直接从 [最新 Release](https://github.com/Moyre39/semi-utils-web/releases/latest) 的 **Assets** 下载文件名以 `-dist.zip` 结尾的部署包。解压后将 `index.html` 和同级文件、目录一起上传到 HTTPS 站点，即可跳过本地构建。GitHub 自动生成的 `Source code` 压缩包用于从源码构建。
 
 准备 Git、Node.js 24 和随附的 npm。在终端执行以下命令。
 
