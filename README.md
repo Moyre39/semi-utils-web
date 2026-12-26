@@ -2,6 +2,8 @@
 
 > 本项目的 Web 版由 AI 辅助开发，AI 参与了代码编写、测试和文档撰写。
 
+**[在线使用 Semi-Utils](https://m0ye.cn/tool/semi-utils-web/)** · [下载静态部署包](https://github.com/Moyre39/semi-utils-web/releases/latest)
+
 在浏览器里给照片加上镜头、机身、焦距、光圈、快门和 ISO。拖入照片，选择模板，预览后单张导出或批量下载 ZIP。照片和 EXIF 都在本机处理，部署只需要静态文件托管。
 
 这是 [leslievan / Semi-Utils](https://github.com/leslievan/semi-utils) 的社区 Web 移植版，由 [Moyre39](https://github.com/Moyre39) 维护。原项目的照片布局和参数处理在浏览器中用 Vue、TypeScript 和 Canvas 重新实现。
